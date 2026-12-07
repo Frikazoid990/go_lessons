@@ -1,6 +1,6 @@
 # Lesson 1.1 Assignment — Module and Import
 
-> Неполное восстановление. Источник: запись блока 1 в `Obsidian Vault/⚙️SystemNotes⚙️/AI Learning/Learning Progress.md` и `Go Lesson Guide.md`. Полная исходная формулировка задания в доступных чатах не найдена.
+> Неполное восстановление. Источник: запись блока 1 в Learning Progress и `Go Lesson Guide.md`. Полная исходная формулировка задания в доступных чатах не найдена.
 
 Зафиксированные в прогрессе элементы практики:
 

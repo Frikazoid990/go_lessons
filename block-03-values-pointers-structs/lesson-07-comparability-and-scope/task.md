@@ -1,6 +1,3 @@
-> [!info] Navigation
-> Карты: `Obsidian Vault/📌 Navigation.md` · `Obsidian Vault/📚Study📚/⌨️🖱️Programming/📌Useful links.md`.
-
 # Lesson 3.7 — Reservation Snapshot
 
 Источник условия: урок 3.7 в чате Lesson 3.7; перенесено из Current Assignment заметки Go Learning Status 7 декабря 2026 года.

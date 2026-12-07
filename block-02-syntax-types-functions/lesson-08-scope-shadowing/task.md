@@ -23,6 +23,6 @@
 2. Почему `limit, extra := 4, 2` во вложенном блоке и в том же блоке, где объявлен `limit`, дают разный результат?
 3. Где доступны переменные, объявленные в начальной инструкции `if` и `for`?
 
-Источник условия: ранее действовавший раздел **Current Assignment** в Go Learning Status; требование повторно отвечать на вопросы снято после обсуждения в чате. Урок завершён, текущая точка продолжения — в `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/🧭 Go Learning Status.md`.
+Источник условия: ранее действовавший раздел **Current Assignment** в Go Learning Status; требование повторно отвечать на вопросы снято после обсуждения в чате. Урок завершён, текущая точка продолжения — в Go Learning Status.
 
-Теория и примеры: `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/Block Notes/🧱 Block 02 — Syntax, Types and Functions.md`, раздел **Lesson 2.8 — Scope and Shadowing**.
+Теория и примеры: конспект блока 2, раздел **Lesson 2.8 — Scope and Shadowing**.

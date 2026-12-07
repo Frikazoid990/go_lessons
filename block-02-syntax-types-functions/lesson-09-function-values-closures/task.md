@@ -22,4 +22,4 @@
 2. Когда исполняется тело анонимной функции?
 3. Почему два вызова создающей функции дают независимые счётчики, а копия одного замыкания разделяет состояние?
 
-Источник условия: беседа при выдаче урока 2.9 и раздел Current Assignment в `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/🧭 Go Learning Status.md`. Теория и примеры: раздел Lesson 2.9 в `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/Block Notes/🧱 Block 02 — Syntax, Types and Functions.md`.
+Источник условия: беседа при выдаче урока 2.9 и раздел Current Assignment в Go Learning Status. Теория и примеры: раздел Lesson 2.9 в конспекте блока 2.

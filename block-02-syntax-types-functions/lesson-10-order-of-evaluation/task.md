@@ -56,4 +56,4 @@
 
 Ответы на три вопроса урока из чата, прогноз, фактический вывод, код из `main.go` и краткое объяснение исправления с `revision`.
 
-**Происхождение условия:** выдано в беседе Lesson 2.10; согласовано с разделом Current Assignment в `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/🧭 Go Learning Status.md`. Теория и примеры — раздел Lesson 2.10 в `Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/Block Notes/🧱 Block 02 — Syntax, Types and Functions.md`.
+**Происхождение условия:** выдано в беседе Lesson 2.10; согласовано с разделом Current Assignment в Go Learning Status. Теория и примеры — раздел Lesson 2.10 в конспекте блока 2.

@@ -30,5 +30,5 @@
 
 **Происхождение:** условие уточнено в беседе Lesson 3.1 по просьбе пользователя. Предметный пример согласован с разделом Lesson 3.1 конспекта блока 3.
 
-**Источник условия:** раздел Current Assignment в Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/🧭 Go Learning Status.md и беседа Lesson 3.1. Теория и примеры — раздел Lesson 3.1 в конспекте Obsidian Vault/📚Study📚/⌨️🖱️Programming/⌨️Backend/Go/Block Notes/📦 Block 03 — Values, Pointers and Structs.md.
+**Источник условия:** раздел Current Assignment в Go Learning Status и беседа Lesson 3.1. Теория и примеры — раздел Lesson 3.1 в конспекте блока 3.
 

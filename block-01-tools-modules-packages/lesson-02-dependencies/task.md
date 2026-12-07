@@ -1,6 +1,6 @@
 # Lesson 1.2 Assignment — Dependencies
 
-> Неполное восстановление. Источник: запись блока 1 в `Obsidian Vault/⚙️SystemNotes⚙️/AI Learning/Learning Progress.md` и `Go Lesson Guide.md`. Полная исходная формулировка задания в доступных чатах не найдена.
+> Неполное восстановление. Источник: запись блока 1 в Learning Progress и `Go Lesson Guide.md`. Полная исходная формулировка задания в доступных чатах не найдена.
 
 Зафиксированные в прогрессе элементы практики:
 
