@@ -1,17 +1,28 @@
 package main
 
-import (
-	"fmt"
-	"unsafe"
-)
+import "fmt"
 
 func main() {
-	a := [3]string{"fdsfsd", "65436", "15"}
-	fmt.Println(len(a), unsafe.Sizeof(a), unsafe.Sizeof(a[0]))
-	fmt.Printf("%p %p %p\n", &a[0], &a[1], &a[2])
-	p0 := uintptr(unsafe.Pointer(&a[0]))
-	p1 := uintptr(unsafe.Pointer(&a[1]))
-	p2 := uintptr(unsafe.Pointer(&a[2]))
-	
-	fmt.Println(p1-p0, p2-p1) // 16 16
+	baseline := [3]int{100, 200, 300}
+	draft := baseline
+	draft[0] = 150
+
+	s, r := previewTotal(draft, 2, 400)
+	fmt.Printf("Допустимый индекс: %d %t\n", s, r)
+	s1, r1 := previewTotal(draft, 3, 400)
+	fmt.Printf("Индекс вне массива: %d %t\n", s1, r1)
+	fmt.Println("Исходный план:", baseline)
+	fmt.Println("Черновик:", draft)
+}
+
+func previewTotal(array [3]int, index int, newLimit int) (int, bool) {
+	if (index < 0 || index == len(array) || index >= len(array)) || newLimit < 0 {
+		return 0, false
+	}
+	array[index] = newLimit
+	var sum int
+	for i := 0; i < len(array); i++ {
+		sum += array[i]
+	}
+	return sum, true
 }
